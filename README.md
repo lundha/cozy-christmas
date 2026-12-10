@@ -1,5 +1,7 @@
 # Cozy Christmas
 
+![The terminal scene at 10% context fill, a clear night, and at 95%, a blizzard](assets/demo.gif)
+
 A cozy Christmas scene for Claude Code. Snow falls behind the conversation, and a fireplace with a garland, stockings and candles burns next to a lit Christmas tree. The snow follows the context window: a clear night below 20% context fill, a light snowfall from 20%, and a blizzard when the context is almost full.
 
 ## What you see
