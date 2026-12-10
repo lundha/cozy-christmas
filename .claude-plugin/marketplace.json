@@ -1,0 +1,11 @@
+{
+  "name": "cozy-christmas",
+  "owner": { "name": "lundha" },
+  "plugins": [
+    {
+      "name": "cozy-christmas",
+      "source": "./",
+      "description": "A cozy Christmas scene: a fireplace, a tree, and snow that grows into a blizzard as the context fills"
+    }
+  ]
+}

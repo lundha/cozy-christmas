@@ -1,0 +1,7 @@
+{
+  "name": "cozy-christmas",
+  "version": "0.1.0",
+  "description": "A cozy Christmas scene: a fireplace, a tree, and snow that grows into a blizzard as the context fills",
+  "author": { "name": "Ignite" },
+  "types": "./types/index.d.ts"
+}
